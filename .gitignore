@@ -1,0 +1,12 @@
+# 個人資料（每個人自己的待辦、設定和備份，不上傳）
+data.json
+settings.json
+backups/
+error.log
+*.tmp
+
+# 編譯產物（請到 Releases 下載，或自己用 build.ps1 編譯）
+*.exe
+
+# 跟這個程式無關的資料夾
+壁紙/
